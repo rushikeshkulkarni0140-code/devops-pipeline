@@ -10,7 +10,7 @@ def home():
     <html>
     <head><title>DevOps Pipeline App</title></head>
     <body style="font-family: Arial; text-align: center; margin-top: 50px; background-color: #1a1a2e; color: #eaeaea;">
-        <h1>Hello DevOps! 🚀</h1>
+        <h1>Hello DevOps! 😊</h1>
         <p>Version: {version}</p>
         <p>This app was deployed automatically via CI/CD pipeline.</p>
         <p>Running on AWS ECS Fargate.</p>
