@@ -59,13 +59,6 @@ The following architecture illustrates the complete CI/CD workflow, from local a
 ```mermaid
 flowchart TB
 
-A["Developer"] --> B["GitHub Repository"]
-    B --> C["GitHub Actions"]
-    C --> D["Amazon ECR"]
-    D --> E["Amazon ECS Fargate"]
-    E --> F["Live Flask Application"]
-```
- 
     subgraph LOCAL["1. LOCAL MACHINE - DEVELOPER ENVIRONMENT"]
         DEV["Developer"]
         CODE["Flask Application<br/>app.py<br/>Dockerfile"]
