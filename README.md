@@ -1,9 +1,16 @@
 # 🚀 Deploy a Docker Application to AWS ECS Fargate Using CI/CD
 
-**Project by:** Rushikesh Kulkarni  
+**Project Name:** Deploy a Docker Application to AWS ECS Fargate Using CI/CD
+**Author:** Rushikesh Kulkarni  
 **Project Type:** Cloud Computing | DevOps | CI/CD  
 **Cloud Provider:** Amazon Web Services (AWS)  
 **AWS Region:** Asia Pacific (Sydney) – `ap-southeast-2`
+
+
+## Project Links
+
+- **Project Report:** [View PDF Report](https://github.com/rushikeshkulkarni0140-code/devops-pipeline/blob/main/project-documentation/aws-ecs-fargate-cicd-project.pdf.pdf)
+- **GitHub Repository:** [View Source Code](https://github.com/rushikeshkulkarni0140-code/devops-pipeline)
 
 ---
 
