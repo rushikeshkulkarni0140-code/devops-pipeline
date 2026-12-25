@@ -10,7 +10,7 @@
 ## Project Links
 
 - **Project Report:** [View PDF Report](https://github.com/rushikeshkulkarni0140-code/devops-pipeline/blob/main/project-documentation/aws-ecs-fargate-cicd-project.pdf.pdf)
-- **GitHub Repository:** [View Source Code](https://github.com/rushikeshkulkarni0140-code/devops-pipeline)
+
 
 ---
 
