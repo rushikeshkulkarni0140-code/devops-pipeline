@@ -429,4 +429,3 @@ This hands-on experience strengthened my understanding of Docker containerizatio
 
 ---
 
-**Project by Rushikesh Kulkarni**
