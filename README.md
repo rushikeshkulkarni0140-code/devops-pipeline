@@ -1,6 +1,7 @@
 # 🚀 Deploy a Docker Application to AWS ECS Fargate Using CI/CD
 
 **Project Name:** Deploy a Docker Application to AWS ECS Fargate Using CI/CD
+
 **Author:** Rushikesh Kulkarni  
 **Project Type:** Cloud Computing | DevOps | CI/CD  
 **Cloud Provider:** Amazon Web Services (AWS)  
