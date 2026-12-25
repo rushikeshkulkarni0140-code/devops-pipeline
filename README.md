@@ -63,7 +63,7 @@ The following architecture illustrates the complete CI/CD workflow, from local a
 
 ### Architecture Flowchart
 
-![AWS ECS Fargate CI/CD Architecture](docs/architecture/aws_ecs_fargate_cicd_architecture (1).png)
+![AWS ECS Fargate CI/CD Architecture](docs/architecture/aws_ecs_fargate_cicd_architecture%20%281%29.png)
 
 ### Architecture Components
 
